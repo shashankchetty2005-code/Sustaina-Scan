@@ -160,5 +160,14 @@
         "recycle": "60%",
         "image": "colgate.png",
         "date": "09 Dec 2025"
+    },
+    {
+        "barcode": "8902468135797",
+        "name": "Surf Excel Detergent",
+        "plastic": "82%",
+        "co2": "1.15 kg CO\u00e2\u201a\u201a",
+        "recycle": "30%",
+        "image": "surfexcel.png",
+        "date": "09 Dec 2025"
     }
 ]
