@@ -1,0 +1,75 @@
+body {
+    margin: 0;
+    padding: 0;
+    background: #0b0d10;
+    font-family: 'Poppins', sans-serif;
+    color: #ffffff;
+}
+
+.menu-container {
+    margin-left: 120px;
+    padding: 40px;
+}
+
+.page-title {
+    font-size: 36px;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.subtitle {
+    color: #9ddcff;
+    margin-bottom: 30px;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 25px;
+}
+
+/* Glass card style */
+.glass-card {
+    background: rgba(255, 255, 255, 0.06);
+    padding: 25px;
+    border-radius: 20px;
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    box-shadow: 0 8px 25px rgba(0, 255, 255, 0.12);
+    text-decoration: none;
+    transition: 0.3s;
+    color: white;
+    text-align: center;
+}
+
+.feature-card lord-icon {
+    width: 70px;
+    height: 70px;
+}
+
+.feature-card h2 {
+    margin-top: 12px;
+    font-size: 22px;
+}
+
+.feature-card p {
+    margin-top: 6px;
+    opacity: 0.85;
+}
+
+/* Hover Animation */
+.glass-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 12px 35px rgba(0, 255, 255, 0.27);
+    border-color: rgba(0,255,255,0.4);
+}
+
+/* Entry animation */
+@keyframes fadeUp {
+    from { opacity: 0; transform: translateY(15px); }
+    to   { opacity: 1; transform: translateY(0); }
+}
+
+.feature-card {
+    animation: fadeUp 0.5s ease-in-out;
+}

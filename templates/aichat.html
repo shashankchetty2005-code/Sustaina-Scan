@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>AI Chat Assistant</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/aichat.css') }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/sidebar.css') }}">
+
+    <script src="https://cdn.lordicon.com/lordicon.js"></script>
+</head>
+
+<body>
+
+    {% include 'sidebar.html' %}
+
+    <div class="chat-container">
+
+        <h1 class="page-title">AI Eco Assistant</h1>
+        <p class="subtitle">Ask me anything about recycling, plastic types, or sustainability</p>
+
+        <div class="chat-window" id="chatWindow">
+
+            <!-- Example User Message -->
+            <div class="chat-bubble user">
+                How do I dispose of plastic bottles?
+            </div>
+
+            <!-- Example AI Message -->
+            <div class="chat-bubble ai">
+                Plastic bottles should be rinsed and placed in dry waste or recycling bins.
+                Avoid crushing them too much as some recyclers prefer intact bottles.
+            </div>
+
+        </div>
+
+        <!-- Message Input -->
+        <div class="input-area">
+            <input id="chatInput" class="chat-input" type="text" placeholder="Type your message...">
+            
+            <button class="send-btn" id="sendBtn">
+                <lord-icon src="https://cdn.lordicon.com/oqdmuxru.json"
+                           trigger="hover"
+                           colors="primary:#00eaff,secondary:#ffffff">
+                </lord-icon>
+            </button>
+        </div>
+
+    </div>
+
+    <script src="{{ url_for('static', filename='js/aichat.js') }}"></script>
+
+</body>
+</html>

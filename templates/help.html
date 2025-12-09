@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Help & Support</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/help.css') }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/sidebar.css') }}">
+
+    <script src="https://cdn.lordicon.com/lordicon.js"></script>
+</head>
+
+<body>
+
+    {% include 'sidebar.html' %}
+
+    <div class="help-container">
+
+        <h1 class="page-title">Help & Support</h1>
+        <p class="subtitle">Find quick answers or reach out for assistance</p>
+
+        <!-- Quick Help Cards -->
+        <div class="quick-help">
+
+            <div class="glass-card q-card">
+                <lord-icon src="https://cdn.lordicon.com/xfpmsjyc.json"
+                        trigger="hover" style="width:60px;height:60px"
+                        colors="primary:#00eaff,secondary:#ffffff">
+                </lord-icon>
+                <h3>Getting Started</h3>
+                <p>Learn how to use the app and scan products.</p>
+            </div>
+
+            <div class="glass-card q-card">
+                <lord-icon src="https://cdn.lordicon.com/hpxruznz.json"
+                        trigger="hover" style="width:60px;height:60px"
+                        colors="primary:#00eaff,secondary:#ffffff">
+                </lord-icon>
+                <h3>Scanning Issues</h3>
+                <p>Camera not working? Barcode not detected?</p>
+            </div>
+
+            <div class="glass-card q-card">
+                <lord-icon src="https://cdn.lordicon.com/uvextprq.json"
+                        trigger="hover" style="width:60px;height:60px"
+                        colors="primary:#00eaff,secondary:#ffffff">
+                </lord-icon>
+                <h3>Account Support</h3>
+                <p>Profile, rewards, and history help.</p>
+            </div>
+
+        </div>
+
+        <!-- FAQ Section -->
+        <h2 class="section-title">Frequently Asked Questions</h2>
+
+        <div class="faq">
+
+            <div class="faq-item glass-card">
+                <button class="faq-question">How do I scan a product?</button>
+                <div class="faq-answer">
+                    <p>Go to the Scan page → click "Scan Barcode" → point your camera at the barcode.</p>
+                </div>
+            </div>
+
+            <div class="faq-item glass-card">
+                <button class="faq-question">Why is my camera not opening?</button>
+                <div class="faq-answer">
+                    <p>Check if camera permission is allowed. Also ensure no other app is using the camera.</p>
+                </div>
+            </div>
+
+            <div class="faq-item glass-card">
+                <button class="faq-question">What does the Eco Score mean?</button>
+                <div class="faq-answer">
+                    <p>Eco Score is a measure of your recycling habits based on your scan history.</p>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Support Contact Card -->
+        <div class="glass-card support-card">
+            <h2>Contact Support</h2>
+
+            <p>If you didn't find what you were looking for, our team is ready to help.</p>
+
+            <div class="support-buttons">
+                <button class="contact-btn">
+                    <lord-icon src="https://cdn.lordicon.com/ehfubvwr.json"
+                        trigger="hover" colors="primary:#00eaff,secondary:#ffffff">
+                    </lord-icon>
+                    Email Support
+                </button>
+
+                <button class="contact-btn">
+                    <lord-icon src="https://cdn.lordicon.com/mxrtqfgo.json"
+                        trigger="hover" colors="primary:#00eaff,secondary:#ffffff">
+                    </lord-icon>
+                    Live Chat
+                </button>
+            </div>
+        </div>
+
+    </div>
+
+    <script src="{{ url_for('static', filename='js/help.js') }}"></script>
+
+</body>
+</html>

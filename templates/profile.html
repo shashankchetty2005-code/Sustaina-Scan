@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Profile</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/profile.css') }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/sidebar.css') }}">
+    <script src="https://cdn.lordicon.com/lordicon.js"></script>
+</head>
+
+<body>
+
+    <!-- Sidebar (your existing one) -->
+    {% include 'sidebar.html' %}
+
+    <!-- Main Profile Area -->
+    <div class="profile-container">
+
+        <div class="glass-card profile-header">
+            <div class="avatar">
+                <img src="https://cdn-icons-png.flaticon.com/512/149/149071.png">
+            </div>
+
+            <h1 class="user-name">Shashank</h1>
+            <p class="user-role">Eco-Conscious User</p>
+
+            <div class="quick-stats">
+                <div class="stat glass-item">
+                    <h3>Total Scans</h3>
+                    <p>48</p>
+                </div>
+                <div class="stat glass-item">
+                    <h3>Recycling Score</h3>
+                    <p>82</p>
+                </div>
+                <div class="stat glass-item">
+                    <h3>Impact Rank</h3>
+                    <p>#14,322</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Information Sections -->
+        <div class="glass-card details-card">
+            <h2>About You</h2>
+            <p><strong>City:</strong> Bengaluru, Karnataka</p>
+            <p><strong>Member Since:</strong> 2025</p>
+            <p><strong>Eco Points Earned:</strong> 620</p>
+            <p><strong>Badges Unlocked:</strong> 6</p>
+        </div>
+
+        <div class="glass-card details-card">
+            <h2>Achievements</h2>
+            <ul class="achievements">
+                <li>♻️ Recycled 10+ plastic items</li>
+                <li>🌱 Reduced carbon footprint by 1.2 kg</li>
+                <li>⭐ Beginner Eco Warrior badge</li>
+                <li>🔥 Consistent Scanner Streak: 7 days</li>
+            </ul>
+        </div>
+
+        <button class="edit-btn">Edit Profile</button>
+
+    </div>
+
+</body>
+</html>

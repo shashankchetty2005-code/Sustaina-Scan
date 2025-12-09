@@ -1,0 +1,103 @@
+body {
+    margin: 0;
+    padding: 0;
+    background: #0b0d10;
+    font-family: 'Poppins', sans-serif;
+    color: white;
+}
+
+.chat-container {
+    margin-left: 120px;
+    padding: 40px;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.page-title {
+    font-size: 32px;
+    margin-bottom: 3px;
+}
+
+.subtitle {
+    color: #9ddcff;
+    margin-bottom: 20px;
+}
+
+.chat-window {
+    flex: 1;
+    overflow-y: auto;
+    padding-right: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+/* CHAT BUBBLES */
+.chat-bubble {
+    max-width: 65%;
+    padding: 14px 18px;
+    border-radius: 16px;
+    line-height: 1.4;
+    animation: fadeIn 0.3s ease;
+    font-size: 15px;
+}
+
+/* USER MESSAGE */
+.chat-bubble.user {
+    background: rgba(0, 255, 255, 0.15);
+    align-self: flex-end;
+    border: 1px solid rgba(0,255,255,0.35);
+    box-shadow: 0 0 10px rgba(0,255,255,0.25);
+}
+
+/* AI MESSAGE */
+.chat-bubble.ai {
+    background: rgba(255,255,255,0.06);
+    align-self: flex-start;
+    border: 1px solid rgba(255,255,255,0.15);
+    backdrop-filter: blur(10px);
+}
+
+/* INPUT AREA */
+.input-area {
+    display: flex;
+    gap: 12px;
+    margin-top: 12px;
+    background: rgba(255,255,255,0.06);
+    padding: 12px;
+    border-radius: 18px;
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255,255,255,0.15);
+    box-shadow: 0 5px 25px rgba(0,255,255,0.12);
+}
+
+.chat-input {
+    flex: 1;
+    background: transparent;
+    border: none;
+    color: white;
+    font-size: 16px;
+    outline: none;
+}
+
+/* SEND BUTTON */
+.send-btn {
+    background: #00eaff;
+    border: none;
+    border-radius: 12px;
+    padding: 10px 14px;
+    cursor: pointer;
+    transition: 0.25s;
+}
+
+.send-btn:hover {
+    background: #00ffff;
+    transform: translateY(-2px);
+}
+
+/* Fade Animation */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to   { opacity: 1; transform: translateY(0); }
+}

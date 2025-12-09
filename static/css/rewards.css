@@ -1,0 +1,117 @@
+body {
+    margin: 0;
+    padding: 0;
+    background: #0b0d10;
+    font-family: 'Poppins', sans-serif;
+    color: white;
+}
+
+.rewards-container {
+    margin-left: 120px;
+    padding: 40px;
+}
+
+.page-title {
+    font-size: 36px;
+    margin-bottom: 5px;
+}
+
+.subtitle {
+    color: #9ddcff;
+    margin-bottom: 25px;
+}
+
+.section-title {
+    margin-top: 30px;
+    margin-bottom: 15px;
+    color: #00eaff;
+}
+
+/* Glassmorphism Base */
+.glass-card {
+    background: rgba(255, 255, 255, 0.06);
+    border-radius: 20px;
+    padding: 25px;
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(255,255,255,0.15);
+    box-shadow: 0 10px 30px rgba(0,255,255,0.12);
+    animation: fadeIn 0.7s ease-in-out;
+}
+
+/* ECO SCORE SECTION */
+.eco-card {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.score-num {
+    font-size: 38px;
+    margin: 10px 0;
+    color: #00eaff;
+}
+
+.progress-bar {
+    width: 100%;
+    height: 12px;
+    background: rgba(255,255,255,0.12);
+    border-radius: 10px;
+    margin-top: 10px;
+}
+
+.progress {
+    height: 100%;
+    background: #00eaff;
+    border-radius: 10px;
+    box-shadow: 0 0 12px rgba(0,255,255,0.5);
+}
+
+.level-text {
+    margin-top: 10px;
+    opacity: 0.9;
+}
+
+/* BADGE GRID */
+.badge-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+.badge-card {
+    text-align: center;
+    padding: 25px;
+}
+
+.badge-card h3 {
+    margin-top: 10px;
+    font-size: 20px;
+}
+
+.badge-card p {
+    opacity: 0.8;
+}
+
+.badge-icon {
+    width: 80px;
+    filter: drop-shadow(0 0 8px rgba(0,255,255,0.3));
+}
+
+/* Locked Badges */
+.locked {
+    opacity: 0.55;
+    filter: grayscale(100%);
+}
+
+/* Hover Animations */
+.badge-card:hover:not(.locked) {
+    transform: translateY(-7px);
+    transition: 0.3s;
+    box-shadow: 0 12px 35px rgba(0,255,255,0.25);
+    border-color: rgba(0,255,255,0.4);
+}
+
+/* Fade Animation */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(25px); }
+    to   { opacity: 1; transform: translateY(0); }
+}

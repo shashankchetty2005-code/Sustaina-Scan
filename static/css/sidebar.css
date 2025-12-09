@@ -1,0 +1,82 @@
+/* --- FIXED LEFT SIDEBAR LAYOUT --- */
+.side-menu {
+    position: fixed;
+    left: 0;
+    top: 0;
+    height: 100vh;
+    width: 90px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 35px;
+
+    padding-top: 30px;
+
+    background: rgba(0, 0, 0, 0.25);
+    backdrop-filter: blur(12px);
+    border-right: 1px solid rgba(0, 255, 255, 0.2);
+
+    box-shadow: 0 0 15px rgba(0, 255, 255, 0.15);
+}
+
+/* Menu icons & labels */
+.menu-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-decoration: none;
+    color: #b0b8c1;
+    font-size: 14px;
+    transition: 0.3s ease;
+}
+
+.menu-item:hover {
+    color: #00eaff;
+    transform: scale(1.08);
+}
+
+.menu-item span {
+    margin-top: 8px;
+}
+
+/* Push main content away from sidebar */
+body {
+    margin-left: 120px !important;
+}
+/* Top-right logo */
+.brand-logo {
+    position: fixed;
+    top: 20px;
+    right: 25px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    z-index: 999;
+    cursor: pointer;
+}
+
+/* Logo Icon */
+.brand-logo img {
+    width: 55px;
+    height: 55px;
+    filter: drop-shadow(0 0 8px rgba(0, 255, 255, 0.6));
+    transition: 0.2s ease-in-out;
+}
+
+.brand-logo img:hover {
+    transform: scale(1.1);
+    filter: drop-shadow(0 0 12px rgba(0, 255, 255, 1));
+}
+
+/* Logo Text */
+.brand-logo span {
+    margin-top: 4px;
+    font-size: 14px;
+    font-weight: 600;
+    color: #00eaff;
+    text-shadow: 0 0 6px rgba(0, 255, 255, 0.7);
+    letter-spacing: 0.5px;
+}

@@ -1,0 +1,217 @@
+/* Basic reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Helvetica, Arial, sans-serif;
+  height: 100vh;
+  width: 100vw;
+  overflow: hidden;
+}
+
+/* Fullscreen background video */
+.background-video {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -1;
+}
+
+
+/* Wrapper that overlays the video and allows pixel-accurate placement */
+.overlay-wrapper {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none; /* UI is still clickable via buttons */
+}
+
+/* EXACT POSITION ABOVE THE BARCODE */
+.main-heading {
+  position: absolute;
+  top: 20%;        /* Move up/down */
+  left: 40%;       /* Move left/right */
+  transform: translate(-50%, -50%);
+  font-size: 4.0rem;
+  font-weight: bold;
+  color: #fff;
+  text-shadow: 0 0 12px rgba(255,255,255,0.7);
+  pointer-events: auto;
+}
+
+/* BUTTON EXACTLY BELOW BARCODE */
+.scan-button {
+  position: absolute;
+  top: 88%;       /* Directly under barcode line */
+  left: 40%;      
+  transform: translate(-50%, -50%);
+  padding: 25px 50px;
+  font-size: 1.7rem;
+  background: rgba(0, 185, 255, 0.75);
+  color: #fff;
+  border: none;
+  border-radius: 14px;
+  cursor: pointer;
+  pointer-events: auto;
+  backdrop-filter: blur(6px);
+  transition: 0.25s ease;
+}
+
+.scan-button:hover {
+  background: rgba(0, 185, 255, 1);
+  transform: translate(-50%, -50%) scale(1.06);
+}
+
+/* Modal for scanner */
+.modal {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.7);
+    z-index: 9999 !important;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.modal-content {
+  background: #111;
+  margin: 40px auto;
+  padding: 20px;
+  width: 90%;
+  max-width: 600px;
+  border-radius: 12px;
+  text-align: center;
+}
+
+#videoContainer {
+  background: #000;
+  width: 100%;
+  aspect-ratio: 4/3;
+  border-radius: 10px;
+}
+
+.close-btn {
+  color: #fff;
+  font-size: 2rem;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  position: absolute;
+  right: 15px;
+  top: 10px;
+}
+/* Left side vertical menu */
+.side-menu {
+  position: fixed;
+  top: 50%;
+  left: 40px;
+  transform: translateY(-50%);
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+  z-index: 20;
+}
+
+/* Circle buttons */
+.circle-btn {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  border: 2px solid rgba(255,255,255,0.4);
+  background: rgba(255,255,255,0.08);
+  backdrop-filter: blur(6px);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: 0.25s ease;
+}
+
+.circle-btn:hover {
+  transform: scale(1.1);
+  background: rgba(255,255,255,0.18);
+  border-color: #00c6ff;
+}
+/* Left Side Icon Menu */
+.side-menu {
+    position: fixed;
+    top: 50%;
+    left: 30px;
+    transform: translateY(-50%);
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    z-index: 2000;
+}
+
+.menu-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    cursor: pointer;
+}
+
+.menu-item lord-icon {
+    filter: drop-shadow(0px 0px 8px rgba(255,255,255,0.4));
+}
+
+.menu-item span {
+    margin-top: 6px;
+    font-size: 0.9rem;
+    color: #ffffff;
+    text-shadow: 0 0 6px rgba(0,255,255,0.7);
+}
+.viewport {
+    width: 100%;
+    height: 70%;
+    z-index: 10000 !important;
+}
+/* Top-right logo */
+.brand-logo {
+    position: fixed;
+    top: 20px;
+    right: 25px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    z-index: 999;
+    cursor: pointer;
+}
+
+/* Logo Icon */
+.brand-logo img {
+    width: 55px;
+    height: 55px;
+    filter: drop-shadow(0 0 8px rgba(0, 255, 255, 0.6));
+    transition: 0.2s ease-in-out;
+}
+
+.brand-logo img:hover {
+    transform: scale(1.1);
+    filter: drop-shadow(0 0 12px rgba(0, 255, 255, 1));
+}
+
+/* Logo Text */
+.brand-logo span {
+    margin-top: 4px;
+    font-size: 14px;
+    font-weight: 600;
+    color: #00eaff;
+    text-shadow: 0 0 6px rgba(0, 255, 255, 0.7);
+    letter-spacing: 0.5px;
+}

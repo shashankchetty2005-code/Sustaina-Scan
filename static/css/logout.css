@@ -1,0 +1,86 @@
+body {
+    margin: 0;
+    padding: 0;
+    background: #0b0d10;
+    font-family: 'Poppins', sans-serif;
+    color: white;
+}
+
+.logout-container {
+    margin-left: 120px;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Glassmorphism Card */
+.glass-card {
+    background: rgba(255,255,255,0.08);
+    padding: 40px;
+    width: 420px;
+    text-align: center;
+    border-radius: 25px;
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(255,255,255,0.18);
+    box-shadow: 0 10px 35px rgba(255,40,40,0.25);
+    animation: fadeIn 0.6s ease-in-out;
+}
+
+.logout-box h1 {
+    font-size: 24px;
+    margin-top: 15px;
+}
+
+.logout-box p {
+    margin: 10px 0 25px;
+    color: #cdeeff;
+}
+
+/* Buttons */
+.button-row {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+}
+
+.cancel-btn, .logout-btn {
+    width: 48%;
+    padding: 12px;
+    text-align: center;
+    border-radius: 12px;
+    text-decoration: none;
+    color: white;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+/* Cancel button (blue) */
+.cancel-btn {
+    background: rgba(0, 255, 255, 0.2);
+    border: 1px solid rgba(0,255,255,0.4);
+}
+
+.cancel-btn:hover {
+    background: rgba(0,255,255,0.35);
+    box-shadow: 0 0 10px rgba(0,255,255,0.4);
+    transform: translateY(-2px);
+}
+
+/* Logout button (red) */
+.logout-btn {
+    background: rgba(255, 77, 77, 0.25);
+    border: 1px solid rgba(255,80,80,0.5);
+}
+
+.logout-btn:hover {
+    background: rgba(255,80,80,0.4);
+    box-shadow: 0 0 15px rgba(255,60,60,0.5);
+    transform: translateY(-2px);
+}
+
+/* Fade Animation */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(25px); }
+    to   { opacity: 1; transform: translateY(0); }
+}

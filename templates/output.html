@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Product Details</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/output.css') }}">
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- Product Card -->
+    <div class="product-card">
+
+        <div class="product-image">
+            <img src="{{ url_for('static', filename='product_images/' + product.image) }}" alt="Product Image">
+        </div>
+
+        <h1 class="product-name">{{ product.name }}</h1>
+
+        <div class="stats">
+
+            <div class="stat-box">
+                <h3>Plastic Content</h3>
+                <p class="stat-value plastic">{{ product.plastic_content }}</p>
+            </div>
+
+            <div class="stat-box">
+                <h3>CO₂ Footprint</h3>
+                <p class="stat-value co2">{{ product.carbon_footprint }}</p>
+            </div>
+
+            <div class="stat-box">
+                <h3>Recyclability</h3>
+                <p class="stat-value recycle">{{ product.recyclability }}</p>
+            </div>
+
+        </div>
+
+        <!-- Recycling Tip -->
+        <div class="tips-box">
+            <h3>Recycling Tip</h3>
+            <p>{{ tip }}</p>
+        </div>
+
+        <!-- Buttons -->
+        <div class="button-row">
+            <a href="/" class="scan-again">Scan Again</a>
+            <a href="/history" class="history-btn">View History</a>
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>

@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Scan History</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/history.css') }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/sidebar.css') }}">
+    <script src="https://cdn.lordicon.com/lordicon.js"></script>
+</head>
+
+<body>
+
+    {% include 'sidebar.html' %}
+
+    <div class="history-container">
+
+        <h1 class="page-title">Scan History</h1>
+        <p class="subtitle">Your previously scanned products with environmental insights</p>
+
+        <div class="history-list">
+
+            {% if history %}
+                {% for item in history %}
+                <div class="glass-item card">
+                    <img src="{{ url_for('static', filename='media/product_images/' + item.image) }}" class="product-img">
+
+                    <div class="details">
+                        <h2>{{ item.name }}</h2>
+                        <p class="date">Scanned on: {{ item.date }}</p>
+                        <p><strong>Plastic Content:</strong> {{ item.plastic }}</p>
+                        <p><strong>CO₂ Footprint:</strong> {{ item.carbon }}</p>
+                        <p><strong>Recyclability:</strong> {{ item.recyclability }}</p>
+                    </div>
+
+                    <lord-icon src="https://cdn.lordicon.com/pithnlch.json"
+                        trigger="loop"
+                        colors="primary:#00eaff,secondary:#ffffff"
+                        class="scan-icon">
+                    </lord-icon>
+                </div>
+                {% endfor %}
+            {% else %}
+                <p style="font-size:1.2rem; opacity:0.7;">No scan history available yet.</p>
+            {% endif %}
+
+        </div>
+
+    </div>
+
+</body>
+</html>

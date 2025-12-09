@@ -1,0 +1,72 @@
+{
+    "8901234567890": {
+        "name": "Bisleri Bottle 1L",
+        "plastic_content": "85%",
+        "carbon_footprint": "0.79 kg CO₂",
+        "recyclability": "90%",
+        "image": "bisleri.png"
+    },
+    "8902223334445": {
+        "name": "Maggi Packet",
+        "plastic_content": "42%",
+        "carbon_footprint": "0.55 kg CO₂",
+        "recyclability": "40%",
+        "image": "maggi.png"
+    },
+    "8901111122225": {
+        "name": "Coca-Cola 500ml",
+        "plastic_content": "78%",
+        "carbon_footprint": "0.92 kg CO₂",
+        "recyclability": "85%",
+        "image": "cocacola.png"
+    },
+    "8905556677772": {
+        "name": "Parachute Coconut Oil",
+        "plastic_content": "65%",
+        "carbon_footprint": "0.48 kg CO₂",
+        "recyclability": "70%",
+        "image": "parachute.png"
+    },
+    "8909998887778": {
+        "name": "Amul Butter",
+        "plastic_content": "40%",
+        "carbon_footprint": "1.35 kg CO₂",
+        "recyclability": "55%",
+        "image": "amulbutter.png"
+    },
+    "8903216549873": {
+        "name": "Colgate Toothpaste",
+        "plastic_content": "72%",
+        "carbon_footprint": "0.62 kg CO₂",
+        "recyclability": "60%",
+        "image": "colgate.png"
+    },
+    "8907776665557": {
+        "name": "Kurkure",
+        "plastic_content": "90%",
+        "carbon_footprint": "0.41 kg CO₂",
+        "recyclability": "20%",
+        "image": "kurkure.png"
+    },
+    "8904321876540": {
+        "name": "Tata Tea Premium",
+        "plastic_content": "55%",
+        "carbon_footprint": "0.88 kg CO₂",
+        "recyclability": "50%",
+        "image": "tatatea.png"
+    },
+    "8902468135797": {
+        "name": "Surf Excel Detergent",
+        "plastic_content": "82%",
+        "carbon_footprint": "1.15 kg CO₂",
+        "recyclability": "30%",
+        "image": "surfexcel.png"
+    },
+    "8901357924681": {
+        "name": "Dairy Milk Chocolate",
+        "plastic_content": "48%",
+        "carbon_footprint": "0.72 kg CO₂",
+        "recyclability": "45%",
+        "image": "dairymilk.png"
+    }
+}

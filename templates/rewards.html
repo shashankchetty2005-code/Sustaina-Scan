@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Rewards & Badges</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/rewards.css') }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/sidebar.css') }}">
+
+    <script src="https://cdn.lordicon.com/lordicon.js"></script>
+</head>
+
+<body>
+
+    {% include 'sidebar.html' %}
+
+    <div class="rewards-container">
+
+        <h1 class="page-title">Your Rewards</h1>
+        <p class="subtitle">Earn badges as you scan and recycle more items</p>
+
+        <!-- Eco Score Section -->
+        <div class="glass-card eco-card">
+            <h2>Your Eco Score</h2>
+            <p class="score-num">620 Points</p>
+
+            <div class="progress-bar">
+                <div class="progress" style="width: 62%;"></div>
+            </div>
+            <p class="level-text">Level: <strong>Eco Guardian</strong></p>
+        </div>
+
+        <!-- Badges Grid -->
+        <h2 class="section-title">Unlocked Badges</h2>
+
+        <div class="badge-grid">
+
+            <!-- Badge 1 -->
+            <div class="badge-card glass-card">
+                <img src="https://cdn-icons-png.flaticon.com/512/616/616408.png" class="badge-icon">
+                <h3>Starter Recycler</h3>
+                <p>Completed 5 scans</p>
+            </div>
+
+            <!-- Badge 2 -->
+            <div class="badge-card glass-card">
+                <img src="https://cdn-icons-png.flaticon.com/512/2583/2583387.png" class="badge-icon">
+                <h3>Eco Explorer</h3>
+                <p>Completed 20 scans</p>
+            </div>
+
+            <!-- Badge 3 -->
+            <div class="badge-card glass-card">
+                <img src="https://cdn-icons-png.flaticon.com/512/684/684908.png" class="badge-icon">
+                <h3>Plastic Reducer</h3>
+                <p>Saved 1kg CO₂ footprint</p>
+            </div>
+
+            <!-- Badge 4 -->
+            <div class="badge-card glass-card">
+                <img src="https://cdn-icons-png.flaticon.com/512/2910/2910791.png" class="badge-icon">
+                <h3>Consistency King</h3>
+                <p>7-day scan streak</p>
+            </div>
+
+        </div>
+
+        <!-- Coming Soon Section -->
+        <h2 class="section-title">Coming Soon</h2>
+
+        <div class="badge-grid">
+
+            <div class="badge-card locked glass-card">
+                <img src="https://cdn-icons-png.flaticon.com/512/992/992700.png" class="badge-icon">
+                <h3>Eco Warrior</h3>
+                <p>Unlock at 1000 points</p>
+            </div>
+
+            <div class="badge-card locked glass-card">
+                <img src="https://cdn-icons-png.flaticon.com/512/3938/3938386.png" class="badge-icon">
+                <h3>Zero Waste Hero</h3>
+                <p>Unlock at 50 scans</p>
+            </div>
+
+        </div>
+
+    </div>
+
+</body>
+</html>

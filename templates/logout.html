@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Logout</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/logout.css') }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/sidebar.css') }}">
+
+    <script src="https://cdn.lordicon.com/lordicon.js"></script>
+</head>
+
+<body>
+
+    {% include 'sidebar.html' %}
+
+    <div class="logout-container">
+
+        <div class="glass-card logout-box">
+
+            <lord-icon
+                src="https://cdn.lordicon.com/wwgtzusr.json"
+                trigger="loop"
+                delay="2000"
+                colors="primary:#ff4d4d,secondary:#ffffff"
+                style="width:120px;height:120px">
+            </lord-icon>
+
+            <h1>Are you sure you want to logout?</h1>
+            <p>You will need to log in again to access your dashboard and scanner.</p>
+
+            <div class="button-row">
+                <a href="menu.html" class="cancel-btn">Cancel</a>
+                <a href="loggedout.html" class="logout-btn">Logout</a>
+            </div>
+
+        </div>
+
+    </div>
+
+</body>
+</html>

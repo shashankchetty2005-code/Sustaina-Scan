@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sustaina Scan</title>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/input.css') }}">
+
+  <!-- Scripts -->
+  <script src="https://unpkg.com/@ericblade/quagga2/dist/quagga.min.js"></script>
+  <script src="https://cdn.lordicon.com/lordicon.js"></script>
+</head>
+
+<body>
+
+<!-- SIDEBAR (FLASK ROUTES FIXED) -->
+<div class="side-menu">
+
+    <a href="/profile" class="menu-item">
+        <lord-icon src="https://cdn.lordicon.com/hrjifpbq.json"
+        trigger="hover" colors="primary:#00eaff,secondary:#ffffff"
+        style="width:55px;height:55px"></lord-icon>
+        <span>Profile</span>
+    </a>
+
+    <a href="/menu" class="menu-item">
+        <lord-icon src="https://cdn.lordicon.com/jxwksgwv.json"
+        trigger="hover" colors="primary:#00eaff,secondary:#ffffff"
+        style="width:55px;height:55px"></lord-icon>
+        <span>Menu</span>
+    </a>
+
+    <a href="/history" class="menu-item">
+        <lord-icon src="https://cdn.lordicon.com/gqdnbnwt.json"
+        trigger="hover" colors="primary:#00eaff,secondary:#ffffff"
+        style="width:55px;height:55px"></lord-icon>
+        <span>History</span>
+    </a>
+
+    <a href="/aichat" class="menu-item">
+        <lord-icon src="https://cdn.lordicon.com/qtqvorle.json"
+        trigger="hover" colors="primary:#00eaff,secondary:#ffffff"
+        style="width:55px;height:55px"></lord-icon>
+        <span>AI Chat</span>
+    </a>
+
+    <a href="/rewards" class="menu-item">
+        <lord-icon src="https://cdn.lordicon.com/mdgrhyca.json"
+        trigger="hover" colors="primary:#00eaff,secondary:#ffffff"
+        style="width:55px;height:55px"></lord-icon>
+        <span>Rewards</span>
+    </a>
+
+    <a href="/help" class="menu-item">
+        <lord-icon src="https://cdn.lordicon.com/nocovwne.json"
+        trigger="hover" colors="primary:#00eaff,secondary:#ffffff"
+        style="width:55px;height:55px"></lord-icon>
+        <span>Get Help</span>
+    </a>
+
+    <a href="/logout" class="menu-item">
+        <lord-icon src="https://cdn.lordicon.com/rslnizbt.json"
+        trigger="hover" colors="primary:#ff3333,secondary:#ffffff"
+        style="width:55px;height:55px"></lord-icon>
+        <span>Logout</span>
+    </a>
+
+</div>
+
+<!-- MAIN CONTENT -->
+<div class="overlay-wrapper">
+    <h1 class="main-heading">Sustaina Scan</h1>
+    <button id="scanBtn" class="scan-button">Scan Barcode</button>
+</div>
+
+<!-- BACKGROUND VIDEO -->
+<video autoplay muted loop class="background-video" playsinline id="bgVideo">
+    <source src="{{ url_for('static', filename='media/project.mp4') }}" type="video/mp4">
+</video>
+<!-- TOP RIGHT BRAND LOGO -->
+<div class="brand-logo">
+    <img src="https://cdn-icons-png.flaticon.com/512/2917/2917995.png" alt="Leaf Logo">
+
+
+    <span>Sustaina Scan</span>
+</div>
+
+
+<!-- CAMERA MODAL -->
+<div id="cameraModal" class="modal" style="display:none;">
+    <div class="modal-content">
+        <button id="closeModal" class="close-btn">&times;</button>
+        <div id="interactive" class="viewport"></div>
+    </div>
+</div>
+
+<!-- JS -->
+<script src="{{ url_for('static', filename='js/input.js') }}"></script>
+
+</body>
+</html>
