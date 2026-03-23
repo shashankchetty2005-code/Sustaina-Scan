@@ -2,6 +2,7 @@ from flask import Flask, request, jsonify, render_template
 import json
 import os
 from datetime import datetime
+from flask import send_from_directory
 
 app = Flask(__name__, template_folder='templates', static_folder='static')
 
@@ -76,9 +77,22 @@ def help_page():
 def logout():
     return render_template("logout.html")
 
+@app.route("/clear_history", methods=["POST"])
+def clear_history():
+    with open(HISTORY_FILE, "w") as f:
+        json.dump([], f)
+    return jsonify({"status": "cleared"})
 
 # ------------------- SCAN ENDPOINT ---------------------
+@app.route("/global")
+def global_page():
+    return render_template("global.html")
 
+@app.route("/api/country_scores")
+def api_country_scores():
+    # returns JSON mapping of ISO -> data
+    with open(os.path.join("static", "data", "country_scores.json")) as f:
+        return app.response_class(f.read(), mimetype='application/json')
 @app.route('/scan', methods=['POST'])
 def scan():
     barcode = request.json.get("barcode")
@@ -90,6 +104,15 @@ def scan():
         return jsonify({"redirect": f"/output/{barcode}"})
     else:
         return jsonify({"error": "Product not found"}), 404
+@app.route("/api/country/<iso>")
+def api_country(iso):
+    iso = iso.upper()
+    with open(os.path.join("static","data","country_scores.json")) as f:
+        data = json.load(f)
+    item = data.get(iso)
+    if item:
+        return jsonify(item)
+    return jsonify({"error":"not found"}),404
 
 
 # ----------------- OUTPUT PAGE ---------------------

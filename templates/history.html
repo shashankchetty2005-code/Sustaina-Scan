@@ -18,20 +18,31 @@
 
         <h1 class="page-title">Scan History</h1>
         <p class="subtitle">Your previously scanned products with environmental insights</p>
+        <button id="clearHistoryBtn" class="clear-btn">Clear History</button>
+
+            <script>
+            document.getElementById("clearHistoryBtn").onclick = function() {
+                if (confirm("Clear all scan history?")) {
+                    fetch("/clear_history", { method: "POST" })
+                    .then(() => location.reload());
+                }
+            };
+            </script>
 
         <div class="history-list">
 
             {% if history %}
                 {% for item in history %}
                 <div class="glass-item card">
-                    <img src="{{ url_for('static', filename='media/product_images/' + item.image) }}" class="product-img">
+                    <img src="{{ url_for('static', filename='product_images/' + item.image) }}" class="product-img">
 
                     <div class="details">
                         <h2>{{ item.name }}</h2>
                         <p class="date">Scanned on: {{ item.date }}</p>
                         <p><strong>Plastic Content:</strong> {{ item.plastic }}</p>
-                        <p><strong>CO₂ Footprint:</strong> {{ item.carbon }}</p>
-                        <p><strong>Recyclability:</strong> {{ item.recyclability }}</p>
+                        <p><strong>CO₂ Footprint:</strong> {{ item.co2 }}</p>
+                        <p><strong>Recyclability:</strong> {{ item.recycle }}</p>
+
                     </div>
 
                     <lord-icon src="https://cdn.lordicon.com/pithnlch.json"

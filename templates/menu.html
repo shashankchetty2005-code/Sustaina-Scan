@@ -6,7 +6,6 @@
 
     <link rel="stylesheet" href="{{ url_for('static', filename='css/menu.css') }}">
     <link rel="stylesheet" href="{{ url_for('static', filename='css/sidebar.css') }}">
-
     <script src="https://cdn.lordicon.com/lordicon.js"></script>
 </head>
 
@@ -16,64 +15,21 @@
 
     <div class="menu-container">
 
-        <h1 class="page-title">Dashboard</h1>
-        <p class="subtitle">Explore features that help you reduce waste & increase awareness</p>
+        <h1 class="page-title">Global Eco Navigation</h1>
+        <p class="subtitle">Explore eco-scores around the world</p>
 
         <div class="grid">
 
-            <a href="input.html" class="glass-card feature-card">
-                <lord-icon src="https://cdn.lordicon.com/pithnlch.json"
-                           trigger="hover"
-                           colors="primary:#00eaff,secondary:#ffffff">
+            <!-- ONLY ONE CARD -->
+                        <a href="{{ url_for('global_map') }}" class="glass-card feature-card">
+                <lord-icon src="https://cdn.lordicon.com/xcisnzha.json"
+                        trigger="hover"
+                        colors="primary:#00eaff,secondary:#ffffff">
                 </lord-icon>
-                <h2>Scan Product</h2>
-                <p>Identify recycling info using barcode scanning.</p>
+                <h2>Global Eco Navigation</h2>
+                <p>Explore world map & eco scores.</p>
             </a>
 
-            <a href="history.html" class="glass-card feature-card">
-                <lord-icon src="https://cdn.lordicon.com/gqdnbnwt.json"
-                           trigger="hover"
-                           colors="primary:#00eaff,secondary:#ffffff">
-                </lord-icon>
-                <h2>History</h2>
-                <p>Track all your past scans with insights.</p>
-            </a>
-
-            <a href="rewards.html" class="glass-card feature-card">
-                <lord-icon src="https://cdn.lordicon.com/mdgrhyca.json"
-                           trigger="hover"
-                           colors="primary:#00eaff,secondary:#ffffff">
-                </lord-icon>
-                <h2>Rewards</h2>
-                <p>Earn badges & improve your eco-score.</p>
-            </a>
-
-            <a href="aichat.html" class="glass-card feature-card">
-                <lord-icon src="https://cdn.lordicon.com/qtqvorle.json"
-                           trigger="hover"
-                           colors="primary:#00eaff,secondary:#ffffff">
-                </lord-icon>
-                <h2>AI Chat</h2>
-                <p>Ask AI about plastic types & recycling tips.</p>
-            </a>
-
-            <a href="help.html" class="glass-card feature-card">
-                <lord-icon src="https://cdn.lordicon.com/nocovwne.json"
-                           trigger="hover"
-                           colors="primary:#00eaff,secondary:#ffffff">
-                </lord-icon>
-                <h2>Get Help</h2>
-                <p>Find FAQs or contact support.</p>
-            </a>
-
-            <a href="profile.html" class="glass-card feature-card">
-                <lord-icon src="https://cdn.lordicon.com/hrjifpbq.json"
-                           trigger="hover"
-                           colors="primary:#00eaff,secondary:#ffffff">
-                </lord-icon>
-                <h2>Your Profile</h2>
-                <p>View stats, achievements & personal info.</p>
-            </a>
 
         </div>
     </div>

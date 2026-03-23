@@ -4,12 +4,13 @@ const closeModalBtn = document.getElementById('closeModal');
 const viewport = document.getElementById('interactive');
 
 let isScanning = false;
+let detectedOnce = false;   // 🔥 Prevent duplicate detections
 
-// Start scanner
 function startScanner() {
     modal.style.display = 'block';
+    detectedOnce = false;   // Reset every time scanner starts
 
-    // Remove any old detection listeners (avoid duplicate triggers)
+    // Remove old listeners
     Quagga.offDetected();
 
     Quagga.init({
@@ -39,26 +40,26 @@ function startScanner() {
         isScanning = true;
     });
 
-    // Barcode Detection + Redirect
     Quagga.onDetected((data) => {
+        if (detectedOnce) return;   // ⚡ BLOCK next duplicate trigger
+        detectedOnce = true;
+
         const barcode = data.codeResult.code;
 
-        // 🔔 Play beep sound
-        const beep = new Audio("/static/beep.mp3");
-        beep.play();
+        // beep sound
+        new Audio("/static/beep.mp3").play();
 
-        // Call backend
         fetch("/scan", {
             method: "POST",
-            headers: {"Content-Type": "application/json"},
+            headers: { "Content-Type": "application/json" },
             body: JSON.stringify({ barcode })
         })
         .then(res => res.json())
         .then(response => {
-            stopScanner();    // Stop camera immediately
+            stopScanner();
 
             if (response.redirect) {
-                window.location.href = response.redirect;  // go to output.html
+                window.location.href = response.redirect;
             } else {
                 alert("Product not found!");
             }
@@ -71,8 +72,6 @@ function startScanner() {
     });
 }
 
-
-// Stop scanner
 function stopScanner() {
     if (isScanning) {
         Quagga.stop();
@@ -80,7 +79,6 @@ function stopScanner() {
     }
     modal.style.display = 'none';
 }
-
 
 scanBtn.addEventListener('click', startScanner);
 closeModalBtn.addEventListener('click', stopScanner);

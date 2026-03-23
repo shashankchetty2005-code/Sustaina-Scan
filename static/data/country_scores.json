@@ -1,0 +1,5 @@
+{
+  "IN": {"country":"India","eco_score":62,"local_tips":"Prefer refill packs & segregate wet/dry","data_source":"internal"},
+  "US": {"country":"United States","eco_score":74,"local_tips":"Check curbside recycling rules","data_source":"internal"},
+  "CN": {"country":"China","eco_score":55,"local_tips":"Avoid single-use plastics","data_source":"internal"}
+}

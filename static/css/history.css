@@ -85,3 +85,15 @@ body {
     from { opacity: 0; transform: translateY(25px); }
     to   { opacity: 1; transform: translateY(0); }
 }
+.clear-btn {
+    background: #ff4d4d;
+    border: none;
+    padding: 10px 20px;
+    color: white;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-bottom: 20px;
+}
+.clear-btn:hover {
+    background: #ff1a1a;
+}
